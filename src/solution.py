@@ -18,7 +18,7 @@ def main():
     # 1. LOAD DATA
     print(">>> Step 1: Loading Data...")
     try:
-        df = pd.read_csv('../data/SP_v2.csv')
+        df = pd.read_csv('../data/SP_V2.csv')
         print("Data loaded successfully.\n")
     except FileNotFoundError:
         print("Error: CSV file not found. Please make sure the file is in the current directory.")
