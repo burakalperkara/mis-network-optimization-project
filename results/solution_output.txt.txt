@@ -1,0 +1,25 @@
+Step 1: Loading Data...
+Data loaded successfully.
+
+Step 2: Network built. Nodes: 11, Edges: 18
+
+Step 3: Optimization Results (DSS Output)
+Target Route: Yenikapı -> Pendik
+-------------------------------------------------------
+[COST FOCUS] Recommended Route: Yenikapı -> Şişli -> Ümraniye -> Ataşehir -> Pendik
+   > Projected Cost: 320 TL
+   > Implied Distance: 49 km
+
+
+[DISTANCE FOCUS] Alternative Route: Yenikapı -> Kadıköy -> Maltepe -> Pendik
+   > Projected Distance: 29 km
+   > Implied Cost: 425 TL
+-------------------------------------------------------
+
+[FINAL RECOMMENDATION]
+The system recommends the [COST FOCUS] route.
+Reasoning: By accepting a 20 km detour, the operation avoids the high-toll route resulting in a net saving of 105 TL per trip.
+-------------------------------------------------------
+
+Step 4: Generating Network Map...
+Visualization saved as 'network_visualization.png'.
